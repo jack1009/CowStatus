@@ -17086,7 +17086,7 @@
       "is_holiday": false,
       "taifex_close": 38267.23,
       "spot_volume_yi": 7648.65,
-      "margin_balance_yi": null,
+      "margin_balance_yi": 4245.27,
       "usd_twd": 33.12,
       "foreign_spot_yi": -96.22,
       "trust_spot_yi": 195.12,
@@ -17098,6 +17098,25 @@
       "foreign_opt_net_wan": 1.38,
       "small_taifex_retail_ratio": 20.09,
       "micro_taifex_retail_ratio": 13.09,
+      "tsm_adr_change_percent": null
+    },
+    {
+      "date": "2026-12-18",
+      "is_holiday": false,
+      "taifex_close": 38437.38,
+      "spot_volume_yi": 10597.04,
+      "margin_balance_yi": null,
+      "usd_twd": 33.105,
+      "foreign_spot_yi": 207.71,
+      "trust_spot_yi": -10.82,
+      "dealer_spot_yi": 29.38,
+      "foreign_taifex_oi": -104631,
+      "top5_net_contracts": 30846,
+      "top10_net_contracts": 15660,
+      "pc_ratio_percent": 38.01,
+      "foreign_opt_net_wan": 1.41,
+      "small_taifex_retail_ratio": 23.09,
+      "micro_taifex_retail_ratio": 29.5,
       "tsm_adr_change_percent": null
     }
   ]
